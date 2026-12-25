@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roboter Augen</title>
+<style>
+:root{--u:min(0.078125vw,0.1388889vh)}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+.stage{position:fixed;left:50%;top:50%;width:calc(1280 * var(--u));height:calc(720 * var(--u));transform:translate(-50%,-50%)}
+.eye{position:absolute;width:calc(211 * var(--u));height:calc(232 * var(--u));top:calc(244.5 * var(--u));border-radius:calc(88 * var(--u));
+background:radial-gradient(closest-side,#00f9ff 0%,#00eeff 45%,#00d4ff 80%,#00b4ff 110%,#009cff 140%);
+box-shadow:0 0 calc(16 * var(--u)) calc(1 * var(--u)) rgba(0,128,255,1),0 0 calc(52 * var(--u)) calc(5 * var(--u)) rgba(0,128,255,.75),0 0 calc(130 * var(--u)) calc(14 * var(--u)) rgba(0,128,255,.4);
+animation:blink 30s linear infinite}
+.l{left:calc(385 * var(--u))}
+.r{left:calc(685 * var(--u))}
+@keyframes blink{
+0.0000%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+16.5556%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+16.6667%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+16.7778%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+16.8889%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+17.0000%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+17.1111%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+17.2222%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+17.3333%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+17.4444%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+17.5556%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+38.2222%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+38.3333%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+38.4444%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+38.5556%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+38.6667%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+38.7778%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+38.8889%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+39.0000%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+39.1111%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+39.2222%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+59.8889%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+60.0000%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+60.1111%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+60.2222%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+60.3333%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+60.4444%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+60.5556%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+60.6667%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+60.7778%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+60.8889%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+81.5556%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+81.6667%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+81.7778%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+81.8889%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+82.0000%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+82.1111%{height:calc(19 * var(--u));top:calc(351.0 * var(--u))}
+82.2222%{height:calc(47 * var(--u));top:calc(337.0 * var(--u))}
+82.3333%{height:calc(103 * var(--u));top:calc(309.0 * var(--u))}
+82.4444%{height:calc(174 * var(--u));top:calc(273.5 * var(--u))}
+82.5556%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+100.0000%{height:calc(232 * var(--u));top:calc(244.5 * var(--u))}
+}
+</style>
+</head>
+<body>
+<div class="stage"><div class="eye l"></div><div class="eye r"></div></div>
+</body>
+</html>
